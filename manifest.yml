@@ -1,0 +1,24 @@
+name: 新概念英语
+package: community.lazycat.app.nce
+version: 1.0.0
+min_os_version: 1.3.8
+description: 《新概念英语》全四册在线课文朗读、单句点读、中英对照
+homepage: https://github.com/hoothin/NCE
+author: hoothin
+application:
+  subdomain: nce
+  background_task: true
+  public_path:
+    - /
+
+  upstreams:
+    - location: /
+      backend: file:///lzcapp/pkg/content/
+
+locales:
+  zh:
+    name: "新概念英语"
+    description: "《新概念英语》全四册在线课文朗读、单句点读、中英对照"
+  en:
+    name: "New Concept English"
+    description: "Online reading and sentence highlighting of the full four volumes of 'New Concept English', with Chinese-English comparison"
